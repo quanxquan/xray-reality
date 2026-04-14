@@ -21,7 +21,7 @@ if [[ $EUID -ne 0 ]]; then
 fi
 
 # ---------- 参数配置 ----------
-PORT="${PORT:-443}"                              # 监听端口, 可通过环境变量覆盖: PORT=8443 bash xxx.sh
+PORT="${PORT:-8443}"                              # 监听端口, 可通过环境变量覆盖: PORT=8443 bash xxx.sh
 SNI="${SNI:-www.microsoft.com}"                  # 伪装域名 (Reality dest / serverNames)
 DEST="${DEST:-${SNI}:443}"                       # 回落目标
 SHORT_ID="$(openssl rand -hex 8)"                # 8 字节随机 shortId
